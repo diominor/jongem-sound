@@ -1,0 +1,13 @@
+{
+  "name": "jongem-sound",
+  "version": "0.1.0",
+  "description": "Add sound effects and a chiptune music loop to a web game from a plain description. Synthesized in code with the jongem-sound library: no audio files, no dependencies.",
+  "author": {
+    "name": "diominor",
+    "url": "https://github.com/diominor"
+  },
+  "homepage": "https://github.com/diominor/jongem-sound",
+  "repository": "https://github.com/diominor/jongem-sound",
+  "license": "MIT",
+  "keywords": ["game", "audio", "sfx", "chiptune", "music"]
+}

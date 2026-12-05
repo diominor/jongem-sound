@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>jongem-sound preview</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>jongem-sound</h1>
+      <p class="lede">Press a sound to hear it. The data below is what you paste into a game.</p>
+
+      <section>
+        <h2>Sound effects</h2>
+        <div id="presets" class="buttons"></div>
+        <label>Variation <input id="sfx-seed" type="number" min="0" value="0" /></label>
+        <span class="hint">0 is the plain preset. Any other number is a variation.</span>
+      </section>
+
+      <section>
+        <h2>Music loop</h2>
+        <div class="row">
+          <label>Mood <select id="mood"></select></label>
+          <label>Seed <input id="song-seed" type="number" min="1" value="1" /></label>
+          <label>Bars <input id="bars" type="number" min="1" max="32" value="8" /></label>
+        </div>
+        <div class="buttons">
+          <button id="song-play" type="button">Play loop</button>
+          <button id="song-stop" type="button">Stop</button>
+          <button id="song-wav" type="button">Save WAV</button>
+        </div>
+      </section>
+
+      <section>
+        <h2 id="data-title">Data</h2>
+        <canvas id="wave" width="720" height="96" aria-hidden="true"></canvas>
+        <p id="stats" class="hint"></p>
+        <pre id="data"></pre>
+        <button id="copy" type="button">Copy</button>
+      </section>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

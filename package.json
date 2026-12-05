@@ -1,0 +1,48 @@
+{
+  "name": "jongem-sound",
+  "version": "0.1.0",
+  "description": "Game sound effects and chiptune loops as data. Synthesized in code, no audio files, no dependencies.",
+  "license": "MIT",
+  "author": "diominor",
+  "repository": "github:diominor/jongem-sound",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "jongem-sound": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "skills"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "cli": "node --experimental-strip-types src/cli.ts",
+    "preview": "vite preview/"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.0"
+  },
+  "keywords": [
+    "game",
+    "audio",
+    "sfx",
+    "chiptune",
+    "web-audio",
+    "procedural-music",
+    "jongem"
+  ]
+}
