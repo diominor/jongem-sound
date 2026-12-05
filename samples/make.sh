@@ -1,5 +1,7 @@
 #!/bin/sh
-# Regenerates the samples linked from the README. Needs ffmpeg. Run from the repo root after a build.
+# Regenerates the mp3 samples in this folder. Needs ffmpeg. Run from the repo root after a build.
+# The README players are mp4 copies of these, uploaded to GitHub as attachments by hand:
+# only attached video gets a player in a README.
 set -e
 tmp=$(mktemp -d)
 for name in coin jump bounce hit explosion laser powerup click tick win lose; do

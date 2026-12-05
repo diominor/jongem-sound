@@ -18,37 +18,76 @@ music.play();                                         // 끊김 없이 반복되
 
 ## 샘플
 
-이 저장소의 코드로 만든 소리입니다. GitHub는 저장소 안의 음원을 페이지에서 재생해 주지 않아서, 링크를 누르면 mp3가 내려받아집니다. 받지 않고 들으려면 아래 [들어 보기](#들어-보기)의 미리듣기 페이지를 씁니다. 전부 `samples/make.sh`가 CLI로 다시 만들 수 있습니다.
+이 저장소의 코드로 만든 소리입니다. 재생 버튼을 누르면 바로 들립니다. 화면의 물결은 그 소리의 파형입니다.
 
 ### 효과음
 
+<table>
+<tr>
+<td><b>coin</b> · 점수, 아이템 획득<br><video src="https://github.com/user-attachments/assets/a498e0cf-0585-444d-9687-27ecbc4a31b6" controls width="260"></video></td>
+<td><b>jump</b> · 점프, 튀어 오름<br><video src="https://github.com/user-attachments/assets/c18cd033-0fa2-4e35-bd21-d8d35a0d46fc" controls width="260"></video></td>
+<td><b>bounce</b> · 공이 튐, 가벼운 접촉<br><video src="https://github.com/user-attachments/assets/922575c0-413d-4cd2-81ad-7cd12db62f8e" controls width="260"></video></td>
+</tr>
+<tr>
+<td><b>hit</b> · 맞음, 부딪힘<br><video src="https://github.com/user-attachments/assets/8f348bc0-5632-441b-97f2-1d8fe3c003ba" controls width="260"></video></td>
+<td><b>explosion</b> · 폭발, 큰 충돌<br><video src="https://github.com/user-attachments/assets/e6fe9bff-d5cb-4f4a-aa8e-1bc835f4c6cc" controls width="260"></video></td>
+<td><b>laser</b> · 발사<br><video src="https://github.com/user-attachments/assets/34fd2299-9655-4402-bdf6-8a4e46016de1" controls width="260"></video></td>
+</tr>
+<tr>
+<td><b>powerup</b> · 강화, 단계 상승<br><video src="https://github.com/user-attachments/assets/7903649d-fb8b-4bfc-9865-9d083ccfd114" controls width="260"></video></td>
+<td><b>click</b> · 버튼, 탭<br><video src="https://github.com/user-attachments/assets/a3ebbaf7-b78d-423a-bef3-e112c1c5d7d2" controls width="260"></video></td>
+<td><b>tick</b> · 타이머, 작은 눈금<br><video src="https://github.com/user-attachments/assets/ec286688-7982-406c-80c6-bc1ab6c96d6c" controls width="260"></video></td>
+</tr>
+<tr>
+<td><b>win</b> · 성공, 클리어<br><video src="https://github.com/user-attachments/assets/821ffa75-7da1-44a9-8178-4a9fec4c7f15" controls width="260"></video></td>
+<td><b>lose</b> · 실패, 게임 오버<br><video src="https://github.com/user-attachments/assets/b4fde888-4d27-4ca8-a5b5-5ccb4000d20a" controls width="260"></video></td>
+</tr>
+</table>
+
+같은 프리셋에 시드만 바꾼 변주입니다.
+
+<table>
+<tr>
+<td><b>coin 시드 2</b> · coin의 변주<br><video src="https://github.com/user-attachments/assets/0726ae99-6d37-4593-97a4-1bbc95cd7763" controls width="260"></video></td>
+<td><b>coin 시드 5</b> · coin의 변주<br><video src="https://github.com/user-attachments/assets/ce01c59d-8445-4b8d-aa73-afd81b8cad45" controls width="260"></video></td>
+<td><b>coin 시드 9</b> · coin의 변주<br><video src="https://github.com/user-attachments/assets/1adca2ef-dbab-474f-bea9-af9780d41824" controls width="260"></video></td>
+</tr>
+</table>
+
+<details>
+<summary>각 효과음의 데이터와 mp3 파일</summary>
+
 | 프리셋 | 쓰임 | 듣기 | 데이터 |
 | --- | --- | --- | --- |
-| `coin` | 점수, 아이템 획득 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-coin.mp3) | `{"wave": "square", "freq": 988, "jump": {"at": 0.28, "semitones": 5}, "hold": 0.05, "release": 0.3, "volume": 0.35}` |
-| `jump` | 점프, 튀어 오름 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-jump.mp3) | `{"wave": "square", "duty": 0.3, "freq": 300, "slide": 12, "release": 0.22, "volume": 0.35}` |
-| `bounce` | 공이 튐, 가벼운 접촉 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-bounce.mp3) | `{"wave": "sine", "freq": 320, "slide": -10, "release": 0.14, "volume": 0.5}` |
-| `hit` | 맞음, 부딪힘 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-hit.mp3) | `{"wave": "noise", "freq": 3200, "slide": -24, "release": 0.12, "volume": 0.5}` |
-| `explosion` | 폭발, 큰 충돌 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-explosion.mp3) | `{"wave": "noise", "freq": 1400, "slide": -36, "release": 0.7, "lowpass": 2600, "volume": 0.6}` |
-| `laser` | 발사 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-laser.mp3) | `{"wave": "saw", "freq": 1200, "slide": -30, "release": 0.2, "lowpass": 6000, "volume": 0.3}` |
-| `powerup` | 강화, 단계 상승 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-powerup.mp3) | `{"wave": "square", "duty": 0.4, "freq": 440, "slide": 14, "vibrato": {"rate": 18, "depth": 1.5}, "hold": 0.22, "release": 0.25, "volume": 0.3}` |
-| `click` | 버튼, 탭 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-click.mp3) | `{"wave": "sine", "freq": 660, "release": 0.06, "volume": 0.4}` |
-| `tick` | 타이머, 작은 눈금 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-tick.mp3) | `{"wave": "noise", "freq": 9000, "release": 0.03, "volume": 0.25}` |
-| `win` | 성공, 클리어 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-win.mp3) | `{"wave": "square", "duty": 0.4, "freq": 523, "jump": [{"at": 0.2, "semitones": 4}, {"at": 0.4, "semitones": 3}, {"at": 0.6, "semitones": 5}], "hold": 0.36, "release": 0.4, "volume": 0.32}` |
-| `lose` | 실패, 게임 오버 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-lose.mp3) | `{"wave": "triangle", "freq": 392, "slide": -14, "vibrato": {"rate": 7, "depth": 0.6}, "hold": 0.2, "release": 0.45, "volume": 0.5}` |
+| `coin` | 점수, 아이템 획득 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-coin.mp3) | `{"wave": "square", "freq": 988, "jump": {"at": 0.28, "semitones": 5}, "hold": 0.05, "release": 0.3, "volume": 0.35}` |
+| `jump` | 점프, 튀어 오름 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-jump.mp3) | `{"wave": "square", "duty": 0.3, "freq": 300, "slide": 12, "release": 0.22, "volume": 0.35}` |
+| `bounce` | 공이 튐, 가벼운 접촉 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-bounce.mp3) | `{"wave": "sine", "freq": 320, "slide": -10, "release": 0.14, "volume": 0.5}` |
+| `hit` | 맞음, 부딪힘 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-hit.mp3) | `{"wave": "noise", "freq": 3200, "slide": -24, "release": 0.12, "volume": 0.5}` |
+| `explosion` | 폭발, 큰 충돌 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-explosion.mp3) | `{"wave": "noise", "freq": 1400, "slide": -36, "release": 0.7, "lowpass": 2600, "volume": 0.6}` |
+| `laser` | 발사 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-laser.mp3) | `{"wave": "saw", "freq": 1200, "slide": -30, "release": 0.2, "lowpass": 6000, "volume": 0.3}` |
+| `powerup` | 강화, 단계 상승 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-powerup.mp3) | `{"wave": "square", "duty": 0.4, "freq": 440, "slide": 14, "vibrato": {"rate": 18, "depth": 1.5}, "hold": 0.22, "release": 0.25, "volume": 0.3}` |
+| `click` | 버튼, 탭 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-click.mp3) | `{"wave": "sine", "freq": 660, "release": 0.06, "volume": 0.4}` |
+| `tick` | 타이머, 작은 눈금 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-tick.mp3) | `{"wave": "noise", "freq": 9000, "release": 0.03, "volume": 0.25}` |
+| `win` | 성공, 클리어 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-win.mp3) | `{"wave": "square", "duty": 0.4, "freq": 523, "jump": [{"at": 0.2, "semitones": 4}, {"at": 0.4, "semitones": 3}, {"at": 0.6, "semitones": 5}], "hold": 0.36, "release": 0.4, "volume": 0.32}` |
+| `lose` | 실패, 게임 오버 | [mp3 받기](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-lose.mp3) | `{"wave": "triangle", "freq": 392, "slide": -14, "vibrato": {"rate": 7, "depth": 0.6}, "hold": 0.2, "release": 0.45, "volume": 0.5}` |
 
-같은 프리셋의 변주: `coin` 시드 [2](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-coin-seed2.mp3), [5](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-coin-seed5.mp3), [9](https://github.com/diominor/jongem-sound/raw/main/samples/sfx-coin-seed9.mp3)
+</details>
 
 ### 음악
 
-8마디 루프를 두 번 이어 붙여, 반복 지점이 어떻게 들리는지 알 수 있게 했습니다.
+분위기별 8마디 루프입니다. 두 번 이어 붙여서, 반복 지점이 어떻게 들리는지 알 수 있습니다. 모두 `composeSong({ mood, seed: 1 })`의 결과입니다.
 
-| 분위기 | 쓰임 | 듣기 | 만든 코드 |
-| --- | --- | --- | --- |
-| `bright` | 경쾌한 아케이드 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/music-bright.mp3) | `composeSong({ mood: 'bright', seed: 1 })` |
-| `heroic` | 모험, 상승 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/music-heroic.mp3) | `composeSong({ mood: 'heroic', seed: 1 })` |
-| `tense` | 추격, 시간 압박 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/music-tense.mp3) | `composeSong({ mood: 'tense', seed: 1 })` |
-| `calm` | 퍼즐, 메뉴 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/music-calm.mp3) | `composeSong({ mood: 'calm', seed: 1 })` |
-| `spooky` | 어둡고 불안한 장면 | [mp3](https://github.com/diominor/jongem-sound/raw/main/samples/music-spooky.mp3) | `composeSong({ mood: 'spooky', seed: 1 })` |
+<table>
+<tr>
+<td><b>bright</b> · 경쾌한 아케이드<br><video src="https://github.com/user-attachments/assets/67a2b65c-4d29-47e7-81e4-76160466777f" controls width="260"></video></td>
+<td><b>heroic</b> · 모험, 상승<br><video src="https://github.com/user-attachments/assets/586e1963-bd36-4945-9f61-02d582158df3" controls width="260"></video></td>
+<td><b>tense</b> · 추격, 시간 압박<br><video src="https://github.com/user-attachments/assets/b4f42f6e-0152-4d02-9899-d14d8d6d8ee6" controls width="260"></video></td>
+</tr>
+<tr>
+<td><b>calm</b> · 퍼즐, 메뉴<br><video src="https://github.com/user-attachments/assets/4b33bef4-3924-4fa8-9adc-df8bfb96117b" controls width="260"></video></td>
+<td><b>spooky</b> · 어둡고 불안한 장면<br><video src="https://github.com/user-attachments/assets/8500c2e5-be4a-4a28-ade9-58a4bb9617eb" controls width="260"></video></td>
+</tr>
+</table>
 
 `bright` 시드 1이 쓴 멜로디 트랙입니다. 한 줄이 한 마디입니다. 나머지 트랙은 `npx jongem-sound music --mood bright --seed 1 --json`으로 볼 수 있습니다.
 
